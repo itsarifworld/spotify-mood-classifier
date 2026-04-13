@@ -1,0 +1,14 @@
+# Raw data — too large for GitHub
+data/tracks.csv
+data/artists.csv
+data/dict_artists.json
+
+# Python
+__pycache__/
+*.py[cod]
+.env
+dsproject/
+*.ipynb_checkpoints/
+
+# OS
+.DS_Store
