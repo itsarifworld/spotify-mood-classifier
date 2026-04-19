@@ -12,3 +12,4 @@ dsproject/
 
 # OS
 .DS_Store
+*.zip
